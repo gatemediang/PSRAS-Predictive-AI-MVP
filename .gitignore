@@ -1,0 +1,62 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.spec
+build/
+dist/
+
+# --- Virtual Environments ---
+legvenv/
+.venv/
+venv/
+env/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# --- Streamlit ---
+.streamlit/
+.streamlit/secrets.toml
+
+# --- Tests & Coverage ---
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temp ---
+*.log
+logs/
+.tmp/
+**/tmp/
+**/cache/
+
+# --- Environment Files ---
+.env
+.env.*
+
+# --- Models (ignore temp intermediates only) ---
+models/*.tmp
+
+# --- Project-specific ignores ---
+# User requested to exclude these from version control
+technical_docs.docx
+Technical Document.pdf
+generate_pdf_report.py
+
+# --- Optional: Notebook outputs ---
+*.ipynb_checkpoints

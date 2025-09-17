@@ -1,0 +1,54 @@
+{
+  "gender": {
+    "female": {
+      "count": 212,
+      "fpr": 0.0,
+      "fnr": null,
+      "prevalence": 0.0
+    },
+    "male": {
+      "count": 516,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "prevalence": 0.001937984496124031
+    },
+    "nonbinary": {
+      "count": 22,
+      "fpr": 0.0,
+      "fnr": null,
+      "prevalence": 0.0
+    }
+  },
+  "ethnicity": {
+    "other": {
+      "count": 60,
+      "fpr": 0.0,
+      "fnr": null,
+      "prevalence": 0.0
+    },
+    "white": {
+      "count": 439,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "prevalence": 0.002277904328018223
+    },
+    "black": {
+      "count": 117,
+      "fpr": 0.0,
+      "fnr": null,
+      "prevalence": 0.0
+    },
+    "south_asian": {
+      "count": 67,
+      "fpr": 0.0,
+      "fnr": null,
+      "prevalence": 0.0
+    },
+    "mixed": {
+      "count": 67,
+      "fpr": 0.0,
+      "fnr": null,
+      "prevalence": 0.0
+    }
+  }
+}
