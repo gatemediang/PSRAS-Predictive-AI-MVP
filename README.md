@@ -1,4 +1,4 @@
-# Probation services risk assessment system
+# Probation services risk assessment system(“JusticeAI Rehab & Risk MVP)
 An AI-driven decision-support system that combines risk assessment models and personalised rehabilitation recommender systems to assist probation officers, judges, and rehabilitation teams.
 This lightweight AI MVP estimates the probability of reoffending within 12 months to support personalised rehabilitation and risk assessment strategies. Built with scikit-learn/XGBoost pipelines and a Streamlit UI for rapid evaluation.
 
